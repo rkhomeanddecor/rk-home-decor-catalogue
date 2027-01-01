@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RK Home & Decor | Product Catalogue</title>
+<meta name="description" content="Explore the RK Home & Decor product catalogue in Deoria.">
+<style>
+:root{--ink:#171714;--gold:#b87912;--cream:#fbf8ec;--paper:#fffefa;--muted:#77736a;--line:#e9e2d3;--green:#405b43}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:10px;padding:11px 16px;background:var(--ink);color:white;font-weight:650}
+button.alt{background:#eee7d7;color:var(--ink)}button.gold{background:var(--gold)}button.danger{background:#a33b30}
+a{color:inherit}.top{background:#fffdf4;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{max-width:1160px;margin:auto;padding:10px 20px;display:flex;align-items:center;gap:16px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800}.brand img{width:58px;height:58px;object-fit:contain;border-radius:8px}.brand span{font-family:Georgia,serif;font-size:19px}
+.navlinks{display:flex;align-items:center;gap:16px}.navlinks a{text-decoration:none;color:#514b40;font-weight:600}
+.wrap{max-width:1160px;margin:auto;padding:0 20px}.hero{padding:54px 0 34px;display:grid;grid-template-columns:1.05fr .95fr;gap:35px;align-items:center}
+.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font:clamp(38px,5vw,60px)/1.05 Georgia,serif;margin:12px 0 16px;letter-spacing:-1.3px}h2{font:32px Georgia,serif;margin:0 0 8px}.sub{color:var(--muted);max-width:580px}
+.heroimg{background:#eee6d5;border-radius:22px;padding:20px;display:flex;align-items:center;justify-content:center;min-height:300px}.heroimg img{width:100%;max-height:330px;object-fit:contain}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.section{padding:32px 0}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:18px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.controls input,.controls select,.field input,.field textarea,.field select{border:1px solid var(--line);background:white;border-radius:10px;padding:11px 12px;min-width:0}
+.controls input{flex:1;min-width:190px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden}.photo{height:205px;background:#f0eadc;display:grid;place-items:center;color:#a69b85}.photo img{width:100%;height:100%;object-fit:cover}.cardbody{padding:15px}.pill{display:inline-block;border-radius:30px;padding:4px 9px;font-size:11px;font-weight:800;background:#e8efe5;color:var(--green)}.pill.out{background:#f6e5e1;color:#9a3a2e}
+.card h3{margin:9px 0 3px;font-size:17px}.muted{color:var(--muted);font-size:13px}.price{font-weight:800;color:var(--gold);margin:8px 0}.cardfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px}
+.empty{padding:36px;text-align:center;border:1px dashed #cfc4af;border-radius:15px;color:var(--muted);grid-column:1/-1}
+.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}.field{display:grid;gap:6px;margin:10px 0}.field label{font-size:13px;font-weight:700}.field input,.field select,.field textarea{width:100%}.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.adminbar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.hidden{display:none!important}
+footer{margin-top:42px;background:#1d1d19;color:#f9f3e4;padding:32px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot a{color:#f4d28e}
+.modalback{position:fixed;inset:0;background:#0008;display:grid;place-items:center;padding:16px;z-index:20}.modal{background:#fffefa;border-radius:16px;max-width:520px;width:100%;padding:22px;max-height:90vh;overflow:auto}.close{float:right;background:#eee7d7;color:#222;padding:6px 10px}
+.note{background:#fff4d9;border:1px solid #e9d5a8;padding:12px;border-radius:10px;color:#5d4b25;font-size:13px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:32px}.heroimg{min-height:190px}.grid{grid-template-columns:repeat(2,1fr)}.navlinks a:not(.keep){display:none}.brand span{font-size:16px}.photo{height:160px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.photo{height:210px}.row2{grid-template-columns:1fr}.sectionhead{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="top"><nav class="nav">
+<a class="brand" href="#"><img src="assets/rk-logo.webp" alt="RK Home & Decor logo"><span>RK Home & Decor</span></a>
+<div class="navlinks"><a href="#catalog">Catalogue</a><a href="#contact">Contact</a><a href="#" class="keep" onclick="openCustomer();return false">Customer Login</a><button class="alt" onclick="toggleAdmin()">Admin</button></div>
+</nav></header>
+<main class="wrap">
+<section class="hero">
+<div><div class="eyebrow">Make your space feel like home</div><h1>Thoughtful details.<br>Beautiful living.</h1><p class="sub">Explore the RK Home & Decor collection. Browse products, check availability and contact our shop for details.</p><div class="actions"><a href="#catalog"><button class="gold">Explore Catalogue</button></a><a href="https://wa.me/919194000750" target="_blank"><button class="alt">WhatsApp Enquiry</button></a></div></div>
+<div class="heroimg"><img src="assets/rk-logo.webp" alt="RK Home & Decor"></div>
+</section>
+<section class="section" id="catalog"><div class="sectionhead"><div><div class="eyebrow">Discover our collection</div><h2>Product Catalogue</h2><div class="muted">Browse available products from RK Home & Decor.</div></div></div>
+<div class="controls"><input id="search" placeholder="Search products..." oninput="renderProducts()"><select id="category" onchange="renderProducts()"><option value="">All categories</option></select><select id="availability" onchange="renderProducts()"><option value="">All stock status</option><option>In Stock</option><option>Out of Stock</option></select></div>
+<div class="grid" id="products"></div></section>
+<section class="section" id="admin" hidden><div class="eyebrow">Private workspace preview</div><h2>Admin Dashboard</h2><div class="note">Preview mode: product changes are saved only in this browser. Secure admin login, shared cloud database and image storage must be connected before publishing.</div>
+<div class="adminbar"><button onclick="showProductForm()">+ Add Product</button><button class="alt" onclick="exportData()">Export Catalogue JSON</button><button class="alt" onclick="document.getElementById('importFile').click()">Import JSON</button><input hidden id="importFile" type="file" accept="application/json" onchange="importData(event)"></div>
+<div class="panel"><h3>Manage products</h3><div id="adminlist"></div></div>
+</section>
+<section class="section" id="contact"><div class="eyebrow">We are here to help</div><h2>Visit or Contact Us</h2><p class="sub">RK Home & Decor · Deoria, Uttar Pradesh</p><div class="actions"><a href="tel:+919194000750"><button class="alt">Call +91 91940 00750</button></a><a href="https://wa.me/919194000750" target="_blank"><button class="gold">WhatsApp Us</button></a><button class="alt" onclick="openEnquiry()">Send Website Enquiry</button></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>RK Home & Decor</strong><div class="muted" style="color:#c8c0ae">Deoria, Uttar Pradesh</div></div><div>Call / WhatsApp: <a href="https://wa.me/919194000750">+91 91940 00750</a></div><div>© <span id="year"></span> RK Home & Decor</div></div></footer>
+<div id="modalroot"></div>
+<script>
+const KEY='rkhd_products_v1';
+let products=JSON.parse(localStorage.getItem(KEY)||'null')||[
+{id:'sample1',name:'Decorative Vase',category:'Home Decor',description:'Add your product description from Admin.',price:'',showPrice:false,stock:'In Stock',image:''},
+{id:'sample2',name:'Wall Decor',category:'Wall Decor',description:'Add your product description from Admin.',price:'',showPrice:false,stock:'In Stock',image:''},
+{id:'sample3',name:'Table Accent',category:'Accessories',description:'Add your product description from Admin.',price:'',showPrice:false,stock:'Out of Stock',image:''}
+];
+function save(){localStorage.setItem(KEY,JSON.stringify(products));renderProducts();renderAdmin()}
+function money(p){return p.showPrice&&p.price?'₹'+p.price:'Price on enquiry'}
+function renderProducts(){
+ const q=(document.getElementById('search').value||'').toLowerCase(), cat=document.getElementById('category').value, av=document.getElementById('availability').value;
+ const cats=[...new Set(products.map(p=>p.category).filter(Boolean))], sel=document.getElementById('category'), old=sel.value;
+ sel.innerHTML='<option value="">All categories</option>'+cats.map(c=>`<option>${esc(c)}</option>`).join('');sel.value=cats.includes(old)?old:'';
+ const shown=products.filter(p=>(!q||[p.name,p.category,p.description].join(' ').toLowerCase().includes(q))&&(!cat||p.category===cat)&&(!av||p.stock===av));
+ document.getElementById('products').innerHTML=shown.length?shown.map(p=>`<article class="card"><div class="photo">${p.image?`<img src="${p.image}" alt="${esc(p.name)}">`:'Product photo'}</div><div class="cardbody"><span class="pill ${p.stock==='Out of Stock'?'out':''}">${p.stock}</span><h3>${esc(p.name)}</h3><div class="muted">${esc(p.category||'Uncategorised')}</div><div class="muted">${esc(p.description||'')}</div><div class="price">${money(p)}</div><div class="cardfoot"><button class="gold" onclick="openEnquiry('${p.id}')">Enquire</button><span class="muted">RK Home & Decor</span></div></div></article>`).join(''):'<div class="empty">No products found. Please check back soon.</div>';
+}
+function renderAdmin(){const el=document.getElementById('adminlist');if(!el)return;el.innerHTML=products.map(p=>`<div style="display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0;flex-wrap:wrap"><div><b>${esc(p.name)}</b><div class="muted">${esc(p.category)} · ${p.stock} · ${money(p)}</div></div><div><button class="alt" onclick="showProductForm('${p.id}')">Edit</button> <button class="danger" onclick="removeProduct('${p.id}')">Delete</button></div></div>`).join('')||'No products yet.'}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function toggleAdmin(){const a=document.getElementById('admin');a.hidden=!a.hidden;if(!a.hidden){a.scrollIntoView({behavior:'smooth'});renderAdmin()}}
+function showProductForm(id){let p=products.find(x=>x.id===id)||{id:'p'+Date.now(),name:'',category:'',description:'',price:'',showPrice:false,stock:'In Stock',image:''};document.getElementById('modalroot').innerHTML=`<div class="modalback" onclick="if(event.target===this)closeModal()"><div class="modal"><button class="close" onclick="closeModal()">Close</button><h2>${id?'Edit':'Add'} Product</h2><form onsubmit="saveProduct(event,'${p.id}')"><div class="field"><label>Product name *</label><input name="name" required value="${esc(p.name)}"></div><div class="row2"><div class="field"><label>Category</label><input name="category" value="${esc(p.category)}"></div><div class="field"><label>Price (₹)</label><input name="price" value="${esc(p.price)}" placeholder="e.g. 1499"></div></div><div class="field"><label>Description</label><textarea name="description" rows="3">${esc(p.description)}</textarea></div><div class="row2"><div class="field"><label>Stock</label><select name="stock"><option ${p.stock==='In Stock'?'selected':''}>In Stock</option><option ${p.stock==='Out of Stock'?'selected':''}>Out of Stock</option></select></div><div class="field"><label>Show price?</label><select name="showPrice"><option value="no" ${!p.showPrice?'selected':''}>Hide price</option><option value="yes" ${p.showPrice?'selected':''}>Show price</option></select></div></div><div class="field"><label>Product photo URL (optional)</label><input name="image" value="${esc(p.image)}" placeholder="Use an image URL in this preview"></div><button class="gold" type="submit">Save Product</button></form></div></div>`}
+function saveProduct(e,id){e.preventDefault();const f=new FormData(e.target),old=products.find(p=>p.id===id)||{};let p={...old,id,name:f.get('name'),category:f.get('category'),price:f.get('price'),description:f.get('description'),stock:f.get('stock'),showPrice:f.get('showPrice')==='yes',image:f.get('image')};let i=products.findIndex(x=>x.id===id);if(i<0)products.push(p);else products[i]=p;save();closeModal()}
+function removeProduct(id){if(confirm('Delete this product?')){products=products.filter(p=>p.id!==id);save()}}
+function closeModal(){document.getElementById('modalroot').innerHTML=''}
+function openEnquiry(id){const p=products.find(x=>x.id===id);const msg=p?`Hello RK Home & Decor, I am interested in ${p.name}. Please share details.`:'Hello RK Home & Decor, I would like to enquire about your products.';document.getElementById('modalroot').innerHTML=`<div class="modalback" onclick="if(event.target===this)closeModal()"><div class="modal"><button class="close" onclick="closeModal()">Close</button><h2>Product Enquiry</h2><p class="muted">Send your enquiry to our shop.</p><div class="field"><label>Your name</label><input id="enqname" placeholder="Enter your name"></div><div class="field"><label>Mobile number</label><input id="enqphone" placeholder="Enter mobile number"></div><div class="field"><label>Message</label><textarea id="enqmsg" rows="3">${esc(msg)}</textarea></div><button class="gold" onclick="sendEnquiry()">Send via WhatsApp</button> <button class="alt" onclick="alert('Website enquiry storage will be enabled after connecting the live database.')">Submit on Website</button></div></div>`}
+function sendEnquiry(){let n=document.getElementById('enqname').value,ph=document.getElementById('enqphone').value,m=document.getElementById('enqmsg').value;window.open('https://wa.me/919194000750?text='+encodeURIComponent(`Name: ${n}\nMobile: ${ph}\n${m}`),'_blank')}
+function openCustomer(){document.getElementById('modalroot').innerHTML=`<div class="modalback" onclick="if(event.target===this)closeModal()"><div class="modal"><button class="close" onclick="closeModal()">Close</button><h2>Customer Account</h2><div class="note">Account sign-in is a preview only. Email/password and mobile OTP authentication will work after secure authentication is connected.</div><div class="field"><label>Email</label><input type="email" placeholder="you@example.com"></div><div class="field"><label>Password</label><input type="password" placeholder="Password"></div><button onclick="alert('Connect secure authentication to enable customer accounts.')">Continue with Email</button><hr><div class="field"><label>Mobile number</label><input placeholder="+91 mobile number"></div><button class="alt" onclick="alert('SMS OTP provider setup is required to enable mobile login.')">Continue with OTP</button></div></div>`}
+function exportData(){let b=new Blob([JSON.stringify(products,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='rk-home-decor-products.json';a.click();URL.revokeObjectURL(a.href)}
+function importData(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{let d=JSON.parse(r.result);if(Array.isArray(d)){products=d;save();alert('Catalogue imported.')}}catch(_){alert('Invalid JSON file.')}};r.readAsText(f)}
+document.getElementById('year').textContent=new Date().getFullYear();renderProducts();
+</script></body></html>
